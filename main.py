@@ -3,6 +3,7 @@
 
 import os
 
+# The neighbor's photo album is the real villain here, not the clock.
 ENTRY = (
     "Sorry I'm late \u2014 my neighbor caught me at the door with "
     "\"we should catch up sometime,\" and tragically, he meant now, "
